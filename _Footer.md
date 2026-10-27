@@ -1,0 +1,1 @@
+EarA is an unofficial community project and is not affiliated with Nothing Technology or CMF. · [Source](https://github.com/oneydef/EarA-linux) · [GPL-3.0-or-later](https://github.com/oneydef/EarA-linux/blob/main/LICENSE)

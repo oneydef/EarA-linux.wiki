@@ -13,6 +13,7 @@
 - [[Supported Devices]] — current Nothing/CMF compatibility matrix
 - [[Troubleshooting]] — connection, RFCOMM, PipeWire, and audio-profile fixes
 - [[CLI Reference]] — useful commands and examples
+- [[Protocol and Architecture]] — how host audio and earbud controls fit together
 - [[Contributing]] — report a device, file a bug, or submit a pull request
 
 ## Quick start
@@ -26,7 +27,7 @@ For command-line diagnostics:
 
 ```bash
 eara doctor
-eara status --json
+eara --json status
 ```
 
 Nothing Ear (a) is the reference device. CMF Buds 2 has also been hardware-tested for battery, ANC, preset EQ, and custom EQ. Other models use the same protocol family but may need community confirmation.
